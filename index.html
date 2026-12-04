@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>부산 명지 3237-9 | F&B 플래그십 랜드마크 신축 장기임대 제안서</title>
+  <title id="page-title">부산 명지 3237-9 | 오션뷰 593평 장기임대(나대지·맞춤신축 BTS) 제안서</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
@@ -78,29 +78,40 @@
   <header style="background-color: #0a192f;" class="bg-[#0a192f] text-white sticky top-0 z-50 border-b border-amber-500/40 shadow-xl">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
       <div class="flex items-center gap-3">
-        <span class="bg-gradient-to-r from-amber-500 to-yellow-300 text-slate-950 font-black text-xs sm:text-sm px-3 py-1.5 rounded shadow">
+        <span id="hdr-badge" class="bg-gradient-to-r from-amber-500 to-yellow-300 text-slate-950 font-black text-xs sm:text-sm px-3 py-1.5 rounded shadow">
           F&B FLAGSHIP LEASE
         </span>
         <div>
-          <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-white">부산 명지 오션뷰 복합 F&B 타워</h1>
-          <p class="text-xs text-amber-300 font-semibold">11월 말 모델하우스 철거 확정 · 35~40억 신축 투자 · 10년+ 장기임대</p>
+          <h1 id="hdr-title" class="text-base sm:text-lg font-extrabold tracking-tight text-white">부산 명지 오션뷰 복합 F&B 타워</h1>
+          <p id="hdr-sub" class="text-xs text-amber-300 font-semibold">철거 완료 나대지 · 토지 장기임대 & 맞춤 신축 통임대(BTS) 모두 협의</p>
         </div>
       </div>
 
       <nav class="hidden xl:flex items-center gap-5 text-sm font-bold text-slate-100">
         <a href="#slide-1" class="hover:text-amber-400 transition">프로젝트 개요</a>
-        <a href="#slide-2" class="hover:text-amber-400 transition">프랜차이즈 5대 핵심강점</a>
-        <a href="#slide-3" class="hover:text-amber-400 transition">층별 MD & 90대 주차</a>
+        <a href="#slide-2" class="hover:text-amber-400 transition">5대 핵심강점</a>
+        <a href="#slide-3" class="hover:text-amber-400 transition">공간 구성 & 주차</a>
         <a href="#slide-4" class="hover:text-amber-400 transition">오션뷰 & 입지분석</a>
-        <a href="#slide-5" class="hover:text-amber-400 transition text-amber-300">📍 구글지도 위치확인</a>
+        <a href="#slide-5" class="hover:text-amber-400 transition text-amber-300">📍 구글지도</a>
         <a href="#slide-6" class="hover:text-amber-400 transition">11.3만 배후상권</a>
-        <a href="#slide-7" class="hover:text-amber-400 transition">임대차 프로세스 & 문의</a>
+        <a href="#slide-7" class="hover:text-amber-400 transition">임대 조건 & 문의</a>
       </nav>
 
       <div class="flex items-center gap-2.5 ml-auto xl:ml-0">
         <button onclick="togglePPTMode(true)" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs sm:text-sm px-4 py-2 rounded-lg shadow-lg transition transform hover:scale-105">
-          <span>🖥️ 웹 파워포인트(발표 모드) 실행</span>
+          <span>🖥️ 웹 파워포인트(발표 모드)</span>
         </button>
+      </div>
+    </div>
+    <!-- 업종별 맞춤 제안서 원클릭 전환 바 -->
+    <div class="bg-slate-950/90 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center gap-2 overflow-x-auto custom-scrollbar">
+        <span class="text-[11px] font-black text-amber-400 uppercase tracking-wider shrink-0 mr-1">🎯 업종별 맞춤 보기:</span>
+        <button type="button" onclick="setSector('fnb')" id="sec-btn-fnb" class="sector-btn px-3 py-1 rounded-full text-xs font-bold transition whitespace-nowrap">🍽️ F&B · 베이커리</button>
+        <button type="button" onclick="setSector('medical')" id="sec-btn-medical" class="sector-btn px-3 py-1 rounded-full text-xs font-bold transition whitespace-nowrap">🏥 병원 · 요양 · 산후조리원</button>
+        <button type="button" onclick="setSector('hq')" id="sec-btn-hq" class="sector-btn px-3 py-1 rounded-full text-xs font-bold transition whitespace-nowrap">🏢 기업 사옥 · 쇼룸</button>
+        <button type="button" onclick="setSector('edu')" id="sec-btn-edu" class="sector-btn px-3 py-1 rounded-full text-xs font-bold transition whitespace-nowrap">🎓 에듀센터 · 키즈파크</button>
+        <button type="button" onclick="setSector('hotel')" id="sec-btn-hotel" class="sector-btn px-3 py-1 rounded-full text-xs font-bold transition whitespace-nowrap">🏨 부티크 호텔 · 웨딩홀</button>
       </div>
     </div>
   </header>
@@ -124,41 +135,41 @@
         <!-- Left Copy -->
         <div class="lg:w-7/12 space-y-6 text-left">
           <div class="inline-flex flex-wrap items-center gap-2 bg-amber-500/10 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full">
-            <span>📍 부산 강서구 명지동 3237-9 (일반상업지역 593평)</span>
+            <span>📍 부산 강서구 명지동 3237-9 (일반상업지역 F4 · 593평)</span>
             <span class="text-white/40">|</span>
-            <span class="text-emerald-300">대우건설 모델하우스 11월 말 철거 확정</span>
+            <span class="text-emerald-300">기존 건물 철거 완료 · 즉시 착공 가능 나대지</span>
           </div>
 
           <h2 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.18] tracking-tight">
-            명지 영구 오션뷰 1열,<br>
-            <span class="gradient-gold">메가 F&B 신축 통임대</span>
+            <span id="hero-line1">명지 영구 오션뷰 1열,</span><br>
+            <span id="hero-line2" class="gradient-gold">메가 F&B 장기임대 · 신축 통임대</span>
           </h2>
 
-          <p class="text-slate-200 text-base sm:text-lg leading-relaxed font-normal max-w-2xl">
-            1군 건설사(대우건설)가 집객력을 검증한 <strong>593평 3면 코너 대지</strong>입니다. 11월 말 철거 후 <strong>건축주 35~40억 원 직접 투자로 지상 5층 외형·골조를 신축</strong>하며, 대한민국 대표 F&B 브랜드를 위한 <strong>10년 이상 장기 단독 통임대(실내 인테리어 임차인 직접 시공)</strong> 파트너를 모십니다.
+          <p id="hero-desc" class="text-slate-200 text-base sm:text-lg leading-relaxed font-normal max-w-2xl">
+            30m·25m·15m <strong>3면 대로변 코너 593평 깨끗한 나대지</strong>입니다. <strong>① 빈 땅 장기 임대(Ground Lease)</strong>로 직접 건축하시거나, <strong>② 10년+ 단독 통임대 확정 시 건축주 직접 신축 투자(BTS)</strong> 및 <strong>③ 전체 매매(115억 · 추가 조정 가능)</strong>까지 모두 유연하게 협의 가능합니다.
           </p>
 
           <!-- Key Metrics Strip -->
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
             <div class="bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm">
-              <span class="text-xs text-slate-300 block">신축 건축 투자비</span>
-              <strong class="text-xl sm:text-2xl font-black text-amber-400">35~40억 원</strong>
-              <span class="text-[11px] text-slate-200 block mt-0.5">외형·골조 임대인 시공</span>
+              <span class="text-xs text-slate-300 block">유연한 계약 방식</span>
+              <strong class="text-lg sm:text-xl font-black text-amber-400">나대지 · BTS</strong>
+              <span class="text-[11px] text-slate-200 block mt-0.5">토지 임대 · 신축 통임대 모두 협의</span>
             </div>
             <div class="bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm">
-              <span class="text-xs text-slate-300 block">압도적 주차 대수</span>
-              <strong class="text-xl sm:text-2xl font-black text-sky-400">약 90대</strong>
-              <span class="text-[11px] text-slate-200 block mt-0.5">1~3층 대형 자주식 주차</span>
+              <span class="text-xs text-slate-300 block">건축 가능 규모 (F4)</span>
+              <strong id="kpi-scale" class="text-lg sm:text-xl font-black text-sky-400">5~10층 · 87~100대</strong>
+              <span id="kpi-scale-sub" class="text-[11px] text-slate-200 block mt-0.5">건폐 60% / 용적 1,000%</span>
             </div>
             <div class="bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm">
               <span class="text-xs text-slate-300 block">전면 조망 & 동선</span>
-              <strong class="text-xl sm:text-2xl font-black text-emerald-400">영구 오션뷰</strong>
-              <span class="text-[11px] text-slate-200 block mt-0.5">정문 앞 수변산책로 직결</span>
+              <strong class="text-lg sm:text-xl font-black text-emerald-400">영구 오션뷰</strong>
+              <span class="text-[11px] text-slate-200 block mt-0.5">정문 앞 일자 수변공원 직결</span>
             </div>
             <div class="bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm">
-              <span class="text-xs text-slate-300 block">임대차 방식</span>
-              <strong class="text-xl sm:text-2xl font-black text-white">10년+ 통임대</strong>
-              <span class="text-[11px] text-slate-200 block mt-0.5">실내 인테리어 임차인 시공</span>
+              <span class="text-xs text-slate-300 block">부지 현황</span>
+              <strong class="text-lg sm:text-xl font-black text-white">철거 완료</strong>
+              <span class="text-[11px] text-slate-200 block mt-0.5">철거비 0원 · 즉시 착공 가능</span>
             </div>
           </div>
         </div>
@@ -167,50 +178,39 @@
         <div class="lg:w-5/12 w-full">
           <div class="bg-slate-900/95 border-2 border-amber-500/60 rounded-3xl overflow-hidden shadow-2xl">
             <div class="relative group bg-slate-950">
-              <!-- 
-                1순위: 로컬/깃허브의 building image_2.png 또는 building image.png 로드
-                2순위: 미리보기 샌드박스 환경에서 로컬 파일 접근이 막힐 경우, 예전 모델하우스 사진 대신 5층 F&B 조감도 전용 그래픽 표시 및 즉시 파일 선택 지원
-              -->
               <img 
                 id="hero-building-img"
-                src="./building%20image_2.png" 
-                alt="명지 5층 F&B 신축 랜드마크 조감도 (BAKERY & DESSERT CAFE / FINE DINING)" 
+                src="./plan-b-3d.jpg" 
+                alt="명지동 3237-9 신축 개발 3D 컨셉 조감도" 
                 class="w-full h-64 sm:h-72 object-cover transition duration-300"
               >
-              <div class="absolute top-3 left-3 bg-slate-950/90 text-amber-300 text-xs font-bold px-3 py-1.5 rounded-full border border-amber-400/40 shadow">
-                지상 5층 신축 F&B 랜드마크 조감도 (1~3F 주차 / 4~5F 매장)
+              <div id="hero-img-badge" class="absolute top-3 left-3 bg-slate-950/90 text-amber-300 text-xs font-bold px-3 py-1.5 rounded-full border border-amber-400/40 shadow">
+                Plan B · 지상 5층 무지하 오션뷰 F&B 3D 컨셉 조감도
               </div>
-
-              <!-- 미리보기 창에서도 내 컴퓨터의 조감도 사진을 즉시 렌더링할 수 있는 원클릭 버튼 -->
-              <label for="upload-render-input" class=" cursor-pointer absolute top-3 right-3 bg-amber-400 hover:bg-amber-300 text-slate-950 text-[11px] font-black px-2.5 py-1.5 rounded-lg shadow-lg transition flex items-center gap-1">
-                <span>📷 조감도 원본 사진 불러오기</span>
-                <input type="file" id="upload-render-input" accept="image/*" class="hidden" onchange="previewUploadedRender(event)">
-              </label>
-
               <div class="absolute bottom-3 right-3 bg-emerald-600/95 text-white text-xs font-black px-3 py-1 rounded-md shadow">
-                정문 횡단보도 앞 = 오션시티 산책로 & 바다
+                도로 건너편 = 일자 수변공원 & 영구 바다 조망
               </div>
             </div>
             <div class="p-6 space-y-4">
               <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-                <span class="text-xs font-bold text-amber-400 uppercase tracking-wider">PROJECT TIMELINE</span>
-                <span class="text-xs text-slate-300">선점 파트너사 맞춤 골조 반영</span>
+                <span class="text-xs font-bold text-amber-400 uppercase tracking-wider">3 FLEXIBLE DEAL OPTIONS</span>
+                <span class="text-xs text-slate-300">파트너사 맞춤 협의 가능</span>
               </div>
               <div class="space-y-2.5 text-xs sm:text-sm">
                 <div class="flex items-center justify-between bg-slate-800/80 px-3.5 py-2 rounded-lg">
-                  <span class="text-slate-200 font-medium">1. 대우건설 모델하우스 철거 완료</span>
-                  <strong class="text-amber-300">11월 말 확정</strong>
+                  <span class="text-slate-200 font-medium">1. 빈 땅 장기 임대 (Ground Lease)</span>
+                  <strong class="text-emerald-300">가장 유연 · 즉시 착공</strong>
                 </div>
                 <div class="flex items-center justify-between bg-slate-800/80 px-3.5 py-2 rounded-lg">
-                  <span class="text-slate-200 font-medium">2. 외형·골조 건축주 신축 (35~40억 투입)</span>
-                  <strong class="text-sky-300">단독 통임대 선착순 협의</strong>
+                  <span class="text-slate-200 font-medium">2. 맞춤 신축 통임대 (10년+ BTS)</span>
+                  <strong class="text-sky-300">건축주 직접 투자 가능</strong>
                 </div>
                 <div class="flex items-center justify-between bg-slate-800/80 px-3.5 py-2 rounded-lg">
-                  <span class="text-slate-200 font-medium">3. 임차인 실내 인테리어 시공 및 그랜드 오픈</span>
-                  <strong class="text-emerald-300">10년 이상 장기 운영</strong>
+                  <span class="text-slate-200 font-medium">3. 부지 전체 매매 (Sale)</span>
+                  <strong class="text-amber-300">115억 (추가 조정 가능)</strong>
                 </div>
               </div>
-              <p class="text-[11px] text-slate-400 text-right">※ 위 이미지는 5층 신축 건물 이해를 돕기 위한 예상 조감도입니다.</p>
+              <p class="text-[11px] text-slate-400 text-right">※ 가설계안을 바탕으로 제작한 3D 컨셉 조감도입니다 (실제 현장 철거 완료).</p>
             </div>
           </div>
         </div>
@@ -753,10 +753,10 @@
           <div>
             <span class="text-xs font-black text-amber-900 bg-amber-100 border border-amber-300 px-3 py-1 rounded-full uppercase">Lease & Building Specifications</span>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">
-              신축 건축 개요 및 단독 통임대 조건 요약
+              부지 제원 및 장기 임대(나대지 · 맞춤 신축 BTS) 조건 요약
             </h2>
             <p class="text-slate-600 text-sm mt-1">
-              11월 말 모델하우스 철거 직후 신축 공사에 돌입하며, 외형·골조는 임대인이 시공하고 실내 인테리어는 임차인이 직접 시공합니다.
+              기존 모델하우스 철거가 100% 완료된 깨끗한 나대지입니다. <strong>빈 땅 장기 임대(Ground Lease)</strong>는 물론, <strong>10년+ 단독 통임대 시 건축주 직접 신축 투자(BTS)</strong> 및 <strong>전체 매매</strong>까지 모두 유연하게 협의 가능합니다.
             </p>
           </div>
 
@@ -765,35 +765,30 @@
               <tbody class="divide-y divide-slate-200">
                 <tr>
                   <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800 w-1/3 rounded-tl-xl">소재지</th>
-                  <td class="py-3.5 px-4 font-bold text-slate-900">부산광역시 강서구 명지동 3237-9 (3면 코너 필지)</td>
+                  <td class="py-3.5 px-4 font-bold text-slate-900">부산광역시 강서구 명지동 3237-9 (30m·25m·15m 3면 코너)</td>
                 </tr>
                 <tr>
                   <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800">용도지역 / 대지면적</th>
-                  <td class="py-3.5 px-4 text-slate-800">일반상업지역 / <strong>1,960.4㎡ (약 593.0평)</strong></td>
+                  <td class="py-3.5 px-4 text-slate-800">일반상업지역 (F4구역) / <strong>1,960.4㎡ (593.0평)</strong> · 철거 완료 나대지</td>
                 </tr>
                 <tr>
-                  <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800">건축 및 인테리어 분담</th>
+                  <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800">건축 가능 스펙 (F4)</th>
                   <td class="py-3.5 px-4 text-slate-800">
-                    • <strong>임대인(건축주):</strong> 약 35~40억 원 투자 <strong>건물 외형 및 골조 신축</strong><br>
-                    • <strong>임차인(프랜차이즈):</strong> 브랜드 컨셉에 맞춘 <strong>실내 인테리어 직접 시공</strong>
+                    건폐율 <strong>60% 이하</strong> / 용적률 <strong>1,000% 이하</strong> / 층수 <strong>5층~10층</strong><br>
+                    <span class="text-xs text-slate-600">(병원·오피스텔·일반숙박 예외 허용 · 근린생활·판매·교육·업무 가능)</span>
                   </td>
                 </tr>
                 <tr>
-                  <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800">건축 규모 및 주차</th>
-                  <td class="py-3.5 px-4 text-slate-800"><strong>지상 5층</strong> / 자주식 주차 <strong>약 90대</strong> (1~3층 주차장 기준)</td>
-                </tr>
-                <tr>
-                  <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800">권장 층별 용도<br><span class="text-[11px] text-amber-800 font-semibold">(유동적 변경 가능)</span></th>
+                  <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800">보유 가설계안 (2종)</th>
                   <td class="py-3.5 px-4 text-slate-800">
-                    • <strong>1F ~ 3F:</strong> 대형 자주식 주차장 (약 90대) 및 1F 정문 로비<br>
-                    • <strong>4F:</strong> 유명 요식업 프랜차이즈 (파노라마 오션뷰 레스토랑)<br>
-                    • <strong>5F:</strong> 대형 베이커리 & 디저트 카페 (루프탑 연계 가능)
+                    • <strong>Plan A (지하2~지상10층):</strong> 연면적 약 3,976평 / 주차 100대 (병원·사옥·호텔·오피스텔)<br>
+                    • <strong>Plan B (무지하 지상1~5층):</strong> 연면적 약 1,747평 / 자주식 87대 (대형 F&B·베이커리)
                   </td>
                 </tr>
                 <tr>
-                  <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800 rounded-bl-xl">임대 기간 및 방식</th>
+                  <th class="py-3.5 px-4 bg-slate-100 font-bold text-slate-800 rounded-bl-xl">거래 및 임대 방식</th>
                   <td class="py-3.5 px-4 font-black text-emerald-700">
-                    10년 이상 장기 임대 · 100% 건물 전체 단독 통임대 (Master Lease)
+                    ① 빈 땅 장기 임대 (Ground Lease) · ② 10년+ 통임대 시 건축주 직접 신축(BTS) · ③ 전체 매매 115억 원 (추가 조정 가능) — 모두 협의 가능
                   </td>
                 </tr>
               </tbody>
@@ -801,27 +796,27 @@
           </div>
 
           <div class="bg-amber-50 border border-amber-200 p-4 rounded-2xl text-xs sm:text-sm text-amber-950 font-medium">
-            💡 <strong>유연한 공간 구성 안내:</strong> 단독 통임대 파트너사의 출점 전략에 따라 4층 식당·5층 카페 복합 운영 또는 전 층 단일 메가 브랜드 운영 등 내부 구성을 자유롭게 기획하실 수 있습니다.
+            💡 <strong>맞춤형 계약 안내:</strong> 임차 기업이 직접 건물을 지어 운영하는 <strong>나대지 장기 임대</strong>가 가장 신속하게 가능하며, 10년 이상 단독 통임대 계약 시 <strong>건축주 직접 신축 투자(외형·골조 시공 + 인테리어 임차인 시공)</strong>도 적극 협의해 드립니다.
           </div>
         </div>
 
-        <!-- Right: Contact & WeChat / Direct Inquiry Card (High Contrast Fix) -->
+        <!-- Right: Contact & Direct Inquiry Card -->
         <div class="lg:col-span-5 bg-[#0a192f] text-white rounded-3xl p-8 sm:p-10 shadow-2xl border-2 border-amber-400 flex flex-col justify-between">
           <div class="space-y-4">
             <div class="inline-flex items-center gap-2 bg-amber-400 text-slate-950 text-xs font-black px-3.5 py-1.5 rounded-full shadow">
-              <span>📞 프랜차이즈 본사 점포개발팀 전담 창구</span>
+              <span>📞 기업 출점 · 장기임대 · 매매 전담 창구</span>
             </div>
             <h3 class="text-2xl sm:text-3xl font-black text-amber-300 leading-snug">
-              신축 설계 반영(BTS) 및<br>장기 통임대 파트너십 문의
+              나대지 장기임대 · 신축 통임대(BTS)<br>파트너십 전담 문의
             </h3>
             <p class="text-white text-sm leading-relaxed font-normal">
-              11월 말 기존 모델하우스 철거가 확정됨에 따라, 현재 신축 외형·골조 설계 단계에서 통임대 임차인의 요구사항을 반영할 수 있는 <strong class="text-amber-300">최적의 골든타임</strong>입니다. 현장 실사 및 조건 협의를 환영합니다.
+              기존 모델하우스 철거가 완료되어 바로 착공할 수 있는 상태입니다. 귀사의 업종과 출점 전략에 맞춰 <strong class="text-amber-300">나대지 장기 임대, 건축주 신축 통임대(BTS), 전체 매매</strong> 중 가장 유리한 조건으로 협의해 드립니다.
             </p>
           </div>
 
           <div class="my-6 space-y-4 bg-slate-900 p-6 rounded-2xl border border-amber-400/40 shadow-inner">
             <div>
-              <span class="text-xs text-amber-300 font-bold uppercase tracking-widest block">Project Owner & Leasing Agency</span>
+              <span class="text-xs text-amber-300 font-bold uppercase tracking-widest block">Project Owner & Leasing Advisory</span>
               <strong class="text-2xl font-black text-white">네오하우징 주식회사</strong>
             </div>
 
@@ -829,7 +824,7 @@
               <div class="w-10 h-10 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center font-black text-lg shrink-0">📞</div>
               <div>
                 <span class="text-xs text-amber-200 font-semibold block">직통 문의 전화 (Tel)</span>
-                <a href="tel:82-51-803-7522" class="text-lg font-black text-white hover:text-amber-300 transition">051-803-7522 <span class="text-xs font-normal text-slate-300">(+82-51-803-7522)</span></a>
+                <a href="tel:010-3233-4666" class="text-lg font-black text-white hover:text-amber-300 transition">010-3233-4666 <span class="text-xs font-normal text-slate-300">(+82-10-3233-4666)</span></a>
               </div>
             </div>
 
@@ -837,36 +832,27 @@
               <div class="w-10 h-10 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center font-black text-lg shrink-0">✉️</div>
               <div>
                 <span class="text-xs text-amber-200 font-semibold block">임차 의향서 및 도면 협의 (Email)</span>
-                <a href="mailto:dunhill.kim@gmail.com" class="text-base font-bold text-white hover:text-amber-300 transition">dunhill.kim@gmail.com</a>
+                <a href="mailto:docdaelove@gmail.com" class="text-base font-bold text-white hover:text-amber-300 transition">docdaelove@gmail.com</a>
               </div>
             </div>
           </div>
 
           <!-- KakaoTalk QR & Quick Action -->
           <div class="flex items-center gap-4 bg-white text-slate-900 p-4 rounded-2xl shadow-lg border-2 border-[#FEE500]">
-            <div class="relative group shrink-0">
+            <div class="shrink-0">
               <img 
                 id="kakao-qr-img"
                 src="./kakao_qr.png" 
                 alt="카카오톡 상담 QR 코드" 
                 class="w-24 h-24 rounded-xl border border-slate-200 object-contain bg-white p-1 shadow-sm"
               >
-              <label for="upload-kakao-qr-input" class="cursor-pointer absolute -bottom-2 left-1/2 -translate-x-1/2 bg-[#FEE500] hover:bg-amber-300 text-[#3C1E1E] text-[10px] font-black px-2 py-0.5 rounded-full shadow border border-[#3C1E1E]/20 whitespace-nowrap transition">
-                📷 QR 변경
-                <input type="file" id="upload-kakao-qr-input" accept="image/*" class="hidden" onchange="previewUploadedKakaoQR(event)">
-              </label>
             </div>
             <div class="space-y-1.5">
-              <div class="flex flex-wrap items-center gap-1.5">
-                <span class="text-[11px] font-black text-[#3C1E1E] bg-[#FEE500] px-2.5 py-0.5 rounded-md shadow-sm flex items-center gap-1">
-                  💬 카카오톡 1:1 오픈채팅/상담 QR
-                </span>
-                <label for="upload-kakao-qr-input" class="cursor-pointer text-[11px] font-bold text-amber-700 hover:text-amber-900 underline">
-                  [원본 QR 파일 선택]
-                </label>
-              </div>
+              <span class="inline-flex text-[11px] font-black text-[#3C1E1E] bg-[#FEE500] px-2.5 py-0.5 rounded-md shadow-sm items-center gap-1">
+                💬 1:1 전담 상담 QR
+              </span>
               <p class="text-xs font-bold text-slate-900 leading-snug">
-                카카오톡 QR 코드 스캔 또는 전화·이메일로 연락 주시면 신축 가설계 도면 및 상세 통임대 제안서를 즉시 발송해 드립니다.
+                QR 스캔 또는 전화·이메일로 연락 주시면 Plan A/B 가설계 도면 PDF와 맞춤 임대 조건을 즉시 발송해 드립니다.
               </p>
             </div>
           </div>
@@ -1018,146 +1004,107 @@
       }
     });
 
-    // 조감도 이미지 다중 경로 탐색 및 로컬 파일 즉시 미리보기 로직
-    function previewUploadedRender(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = function(e) {
-        const imgEl = document.getElementById('hero-building-img');
-        imgEl.src = e.target.result;
-        try {
-          localStorage.setItem('custom_myongji_render_img', e.target.result);
-        } catch (err) {
-          // 용량 초과 시 세션 내에만 유지
+    // ====== 5대 업종별 원클릭 맞춤 제안서 전환 (?type=fnb | medical | hq | edu | hotel) ======
+    const sectorConfigs = {
+      fnb: {
+        badge: "F&B FLAGSHIP LEASE",
+        hdrTitle: "부산 명지 오션뷰 복합 F&B 타워",
+        hdrSub: "철거 완료 나대지 · 토지 장기임대 & 5층 무지하 맞춤 신축 통임대(BTS) 협의",
+        line1: "명지 영구 오션뷰 1열,",
+        line2: "메가 F&B 장기임대 · 신축 통임대",
+        desc: "30m·25m·15m <strong>3면 대로변 코너 593평 깨끗한 나대지</strong>입니다. <strong>① 빈 땅 장기 임대(Ground Lease)</strong>로 직접 건축하시거나, <strong>② 10년+ 단독 통임대 시 건축주 직접 신축 투자(BTS · 5층 무지하 자주식 87대)</strong> 및 <strong>③ 전체 매매(115억 · 추가 조정 가능)</strong> 모두 협의 가능합니다.",
+        kpiScale: "지상 5층 · 87대",
+        kpiScaleSub: "무지하 공사비 절감 · 자주식 주차",
+        img: "./plan-b-3d.jpg",
+        imgBadge: "Plan B · 지상 5층 무지하 오션뷰 F&B · 루프탑 3D 컨셉 조감도"
+      },
+      medical: {
+        badge: "MEDICAL & WELLNESS LEASE",
+        hdrTitle: "부산 명지 오션뷰 메디컬 · 요양 · 산후조리원 타워",
+        hdrSub: "F4 의료시설 허용 · 부민병원 3분 · 토지 장기임대 & 10층 신축 통임대(BTS) 협의",
+        line1: "부민병원 3분 · 영구 바다 힐링뷰,",
+        line2: "10층 대형 메디컬·산후조리원 통임대",
+        desc: "<strong>의료시설 건축이 허용되는 일반상업지역(F4) 593평 3면 코너 나대지</strong>입니다. 도로 앞 일자 수변공원과 바다 조망으로 환자·산모 힐링에 최상이며, <strong>① 나대지 장기 임대</strong> 또는 <strong>② 10년+ 통임대 시 Plan A(지하2~지상10층, 연면적 3,976평, 주차 100대) 맞춤 신축(BTS)</strong> 및 <strong>③ 전체 매매</strong> 모두 협의 가능합니다.",
+        kpiScale: "지하2~10층 · 100대",
+        kpiScaleSub: "연면적 약 3,976평 · 의료시설 허용",
+        img: "./plan-a-3d.jpg",
+        imgBadge: "Plan A · 지하2~지상10층 대형 메디컬·웰니스 3D 컨셉 조감도"
+      },
+      hq: {
+        badge: "CORPORATE HQ & SHOWROOM",
+        hdrTitle: "부산 명지 3면 대로변 기업 단독 사옥 · 쇼룸",
+        hdrSub: "30m·25m·15m 코너 랜드마크 · 토지 장기임대 & 10층 단독 사옥 신축 통임대(BTS)",
+        line1: "서부산 3면 대로변 압도적 간판 효과,",
+        line2: "기업 단독 사옥 · 쇼룸 장기임대",
+        desc: "녹산·화전·신호공단과 가덕도 신공항(15분)을 잇는 <strong>서부산 관문 593평 3면 코너 나대지</strong>입니다. <strong>① 빈 땅 장기 임대(Ground Lease)</strong>로 원하시는 사옥·수입차 전시장·쇼룸을 직접 신축하시거나, <strong>② 10년+ 통임대 시 건축주 맞춤 신축(BTS · 최대 10층, 주차 100대)</strong> 및 <strong>③ 전체 매매</strong> 모두 협의 가능합니다.",
+        kpiScale: "5~10층 · 100대",
+        kpiScaleSub: "연면적 최대 3,976평 · 업무/전시 가능",
+        img: "./plan-a-3d.jpg",
+        imgBadge: "Plan A · 10층 기업 단독 사옥·쇼룸 3D 컨셉 조감도"
+      },
+      edu: {
+        badge: "GLOBAL EDUCATION & KIDS HUB",
+        hdrTitle: "부산 명지 국제 에듀센터 · 대형 아카데미 · 키즈파크",
+        hdrSub: "영국 로얄러셀스쿨 5분 · 11.3만 신도시 젊은 가족 배후 · 장기임대 & BTS 협의",
+        line1: "로얄러셀스쿨 5분 · 11.3만 신도시,",
+        line2: "글로벌 에듀센터 · 키즈파크 통임대",
+        desc: "부산에서 유일하게 젊은 고소득 학부모 인구가 순유입되는 <strong>명지 3대 신도시 중심 593평 3면 코너 나대지</strong>입니다. 교육연구·운동·문화시설이 모두 허용되며, <strong>① 나대지 장기 임대</strong>, <strong>② 10년+ 통임대 시 맞춤 신축(BTS · 87~100대 넉넉한 주차)</strong>, <strong>③ 전체 매매</strong> 모두 협의 가능합니다.",
+        kpiScale: "5~10층 · 87~100대",
+        kpiScaleSub: "교육연구·운동시설 허용 · 대단지 배후",
+        img: "./plan-a-3d.jpg",
+        imgBadge: "Plan A · 대형 국제 에듀센터·복합 아카데미 3D 컨셉 조감도"
+      },
+      hotel: {
+        badge: "OCEANFRONT HOTEL & WEDDING",
+        hdrTitle: "부산 명지 오션뷰 부티크 호텔 · 웨딩 · 연회 타워",
+        hdrSub: "F4 일반숙박 예외 허용 · 가덕도 신공항 15분 · 장기임대 & 신축 통임대(BTS)",
+        line1: "가덕도 신공항 15분 · 영구 바다 1열,",
+        line2: "부티크 호텔 · 오션뷰 웨딩홀 통임대",
+        desc: "<strong>명지주거단지 F4 구역(일반 숙박시설 예외적 허용) 593평 3면 코너 나대지</strong>입니다. 정문 앞 일자 수변공원과 남동향 바다 조망을 품은 서부산 유일의 오션뷰 숙박·연회 입지로, <strong>① 빈 땅 장기 임대</strong>, <strong>② 10년+ 통임대 시 건축주 맞춤 신축(BTS · 최대 10층, 주차 100대)</strong>, <strong>③ 전체 매매</strong> 모두 협의 가능합니다.",
+        kpiScale: "5~10층 · 100대",
+        kpiScaleSub: "일반숙박(호텔)·문화집회 허용",
+        img: "./plan-a-3d.jpg",
+        imgBadge: "Plan A · 10층 오션뷰 부티크 호텔·연회 타워 3D 컨셉 조감도"
+      }
+    };
+
+    function setSector(sectorKey) {
+      const cfg = sectorConfigs[sectorKey] || sectorConfigs.fnb;
+      const key = sectorConfigs[sectorKey] ? sectorKey : 'fnb';
+      document.title = `부산 명지 3237-9 | ${cfg.hdrTitle}`;
+      const el = (id) => document.getElementById(id);
+      if (el('hdr-badge')) el('hdr-badge').textContent = cfg.badge;
+      if (el('hdr-title')) el('hdr-title').textContent = cfg.hdrTitle;
+      if (el('hdr-sub')) el('hdr-sub').textContent = cfg.hdrSub;
+      if (el('hero-line1')) el('hero-line1').textContent = cfg.line1;
+      if (el('hero-line2')) el('hero-line2').textContent = cfg.line2;
+      if (el('hero-desc')) el('hero-desc').innerHTML = cfg.desc;
+      if (el('kpi-scale')) el('kpi-scale').textContent = cfg.kpiScale;
+      if (el('kpi-scale-sub')) el('kpi-scale-sub').textContent = cfg.kpiScaleSub;
+      if (el('hero-building-img')) el('hero-building-img').src = cfg.img;
+      if (el('hero-img-badge')) el('hero-img-badge').textContent = cfg.imgBadge;
+
+      Object.keys(sectorConfigs).forEach(k => {
+        const btn = el('sec-btn-' + k);
+        if (!btn) return;
+        if (k === key) {
+          btn.className = "sector-btn px-3 py-1 rounded-full text-xs font-black bg-amber-400 text-slate-950 shadow transition whitespace-nowrap";
+        } else {
+          btn.className = "sector-btn px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-slate-200 hover:bg-white/20 transition whitespace-nowrap";
         }
-      };
-      reader.readAsDataURL(file);
+      });
+
+      try {
+        const url = new URL(window.location);
+        url.searchParams.set('type', key);
+        window.history.replaceState({}, '', url);
+      } catch (e) {}
     }
 
-    (function initHeroBuildingImage() {
-      const imgEl = document.getElementById('hero-building-img');
-      if (!imgEl) return;
-
-      // 이전에 사용자가 직접 불러온 조감도 이미지가 브라우저에 저장되어 있다면 최우선 표시
-      try {
-        const savedImg = localStorage.getItem('custom_myongji_render_img');
-        if (savedImg) {
-          imgEl.src = savedImg;
-          return;
-        }
-      } catch (e) {}
-
-      // 깃허브 배포 폴더 및 로컬 폴더 내 가능한 파일명 후보군 순차 탐색 (예전 모델하우스 사진은 절대 불러오지 않음)
-      const candidatePaths = [
-        'building image_2.png',
-        'building%20image_2.png',
-        'building image.png',
-        'building%20image.png',
-        'https://docdaelove-sketch.github.io/Myongji-land-sales/building%20image_2.png',
-        'https://docdaelove-sketch.github.io/Myongji-land-sales/building%20image.png'
-      ];
-      let tryIndex = 0;
-
-      // 샌드박스 환경에서 아직 깃허브에 새 사진이 안 올라갔을 때 보여줄 5층 신축 조감도(BAKERY & DESSERT CAFE / FINE DINING / 1~3F 주차장) 정밀 일러스트 SVG
-      const architecturalRenderSVG = 'data:image/svg+xml;utf8,' + encodeURIComponent(`
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
-          <defs>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#38bdf8"/>
-              <stop offset="60%" stop-color="#bae6fd"/>
-              <stop offset="100%" stop-color="#f0f9ff"/>
-            </linearGradient>
-            <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#0284c7"/>
-              <stop offset="100%" stop-color="#0369a1"/>
-            </linearGradient>
-            <linearGradient id="warmGlow" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#fde047" stop-opacity="0.85"/>
-              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.65"/>
-            </linearGradient>
-          </defs>
-          <!-- Sky & Distant Apartments -->
-          <rect width="800" height="300" fill="url(#sky)"/>
-          <g fill="#cbd5e1" opacity="0.85">
-            <rect x="40" y="95" width="45" height="120" rx="2"/>
-            <rect x="95" y="85" width="50" height="130" rx="2"/>
-            <rect x="160" y="90" width="48" height="125" rx="2"/>
-            <rect x="220" y="95" width="45" height="120" rx="2"/>
-            <rect x="610" y="90" width="52" height="125" rx="2"/>
-            <rect x="675" y="80" width="55" height="135" rx="2"/>
-            <rect x="740" y="95" width="45" height="120" rx="2"/>
-          </g>
-          <!-- Ground & Roads -->
-          <polygon points="0,210 800,210 800,480 0,480" fill="#475569"/>
-          <!-- Ocean & Promenade (Bottom Left) -->
-          <polygon points="0,250 380,480 0,480" fill="#86efac"/>
-          <polygon points="0,275 330,480 0,480" fill="#d9f99d"/>
-          <polygon points="0,310 250,480 0,480" fill="url(#sea)"/>
-          <!-- Promenade Path & Trees -->
-          <line x1="0" y1="265" x2="355" y2="480" stroke="#fef08a" stroke-width="8" stroke-dasharray="12,6"/>
-          <circle cx="90" cy="300" r="14" fill="#15803d"/>
-          <circle cx="150" cy="335" r="16" fill="#166534"/>
-          <circle cx="215" cy="375" r="15" fill="#15803d"/>
-          <circle cx="280" cy="415" r="17" fill="#166534"/>
-          <!-- Main 5-Story Flagship Building (3-Side Corner) -->
-          <!-- Left Concrete Wing -->
-          <polygon points="330,115 365,110 365,335 330,320" fill="#d6d3d1" stroke="#78716c" stroke-width="1.5"/>
-          <!-- Right Concrete Wing -->
-          <polygon points="560,115 595,125 595,325 560,340" fill="#a8a29e" stroke="#57534e" stroke-width="1.5"/>
-          <!-- 5F Bakery & Rooftop Terrace -->
-          <polygon points="365,110 490,105 490,165 365,165" fill="#292524"/>
-          <rect x="372" y="128" width="110" height="34" fill="url(#warmGlow)" stroke="#44403c" stroke-width="2"/>
-          <text x="427" y="122" fill="#fef08a" font-family="sans-serif" font-size="9.5" font-weight="900" text-anchor="middle">BAKERY &amp; DESSERT CAFE (5F)</text>
-          <!-- 5F Rooftop Parasols -->
-          <polygon points="490,145 565,155 565,172 490,165" fill="#78716c"/>
-          <polygon points="502,135 522,135 512,127" fill="#ffffff"/>
-          <polygon points="530,138 550,138 540,130" fill="#ffffff"/>
-          <!-- 4F Fine Dining & Premium Restaurant (Full Glass Curtainwall) -->
-          <polygon points="365,165 565,170 565,228 365,218" fill="url(#warmGlow)" stroke="#292524" stroke-width="3"/>
-          <line x1="405" y1="166" x2="405" y2="220" stroke="#292524" stroke-width="2"/>
-          <line x1="445" y1="167" x2="445" y2="222" stroke="#292524" stroke-width="2"/>
-          <line x1="485" y1="168" x2="485" y2="224" stroke="#292524" stroke-width="2"/>
-          <line x1="525" y1="169" x2="525" y2="226" stroke="#292524" stroke-width="2"/>
-          <rect x="448" y="162" width="115" height="16" fill="#292524"/>
-          <text x="505" y="173" fill="#fde047" font-family="sans-serif" font-size="9" font-weight="900" text-anchor="middle">FINE DINING · RESTAURANT (4F)</text>
-          <!-- 1F~3F 90-Car Parking Tower with Louvers & Green Wall -->
-          <polygon points="365,220 565,230 565,320 365,305" fill="#44403c" stroke="#fbbf24" stroke-width="2.5"/>
-          <!-- Green Wall Accent on 3F -->
-          <polygon points="373,227 440,231 440,256 373,252" fill="#15803d"/>
-          <!-- Louver Lines for 2F-3F Parking -->
-          <line x1="370" y1="262" x2="558" y2="272" stroke="#a8a29e" stroke-width="2"/>
-          <line x1="370" y1="272" x2="558" y2="282" stroke="#a8a29e" stroke-width="2"/>
-          <line x1="370" y1="286" x2="558" y2="296" stroke="#a8a29e" stroke-width="2"/>
-          <line x1="370" y1="296" x2="558" y2="306" stroke="#a8a29e" stroke-width="2"/>
-          <text x="498" y="250" fill="#38bdf8" font-family="sans-serif" font-size="10" font-weight="900" text-anchor="middle">1F~3F 자주식 주차장 (약 90대)</text>
-          <!-- 1F Entrance & Lobby -->
-          <polygon points="365,305 565,320 565,348 365,330" fill="#fde68a" opacity="0.8" stroke="#292524" stroke-width="2"/>
-          <!-- Crosswalk to Promenade -->
-          <g fill="#f8fafc" opacity="0.9">
-            <rect x="330" y="385" width="35" height="6" transform="rotate(-20 330 385)"/>
-            <rect x="340" y="395" width="35" height="6" transform="rotate(-20 340 395)"/>
-            <rect x="350" y="405" width="35" height="6" transform="rotate(-20 350 405)"/>
-          </g>
-          <!-- Guide Banner at Bottom Left -->
-          <rect x="14" y="425" width="490" height="40" rx="8" fill="#0f172a" opacity="0.92" stroke="#fbbf24" stroke-width="1.5"/>
-          <text x="26" y="443" fill="#fde047" font-family="sans-serif" font-size="11.5" font-weight="bold">💡 우측 상단 [📷 조감도 원본 사진 불러오기] 버튼을 눌러 첨부하신 사진을 선택하시면</text>
-          <text x="26" y="458" fill="#ffffff" font-family="sans-serif" font-size="11">즉시 화면에 원본 고해상도 조감도가 고정 저장되며, 깃허브 업로드 시에도 자동 표시됩니다.</text>
-        </svg>
-      `);
-
-      imgEl.onerror = function() {
-        if (tryIndex < candidatePaths.length) {
-          imgEl.src = candidatePaths[tryIndex++];
-        } else {
-          imgEl.onerror = null;
-          imgEl.src = architecturalRenderSVG;
-        }
-      };
-
-      // 초기 로드 실행
-      imgEl.src = candidatePaths[tryIndex++];
-    })();
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      setSector((params.get('type') || 'fnb').toLowerCase());
+    });
 
     // 카카오톡 QR 코드 이미지 다중 경로 탐색 및 로컬 파일 즉시 미리보기/저장 로직
     function previewUploadedKakaoQR(event) {
